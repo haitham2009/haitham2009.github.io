@@ -9,7 +9,7 @@ redirect_from:
 
 - I am currently with the U.S. Army Combat Capabilities Development Command (DEVCOM) Army Research Laboratory (ARL), Adelphi, Maryland, USA.
 
-- I was a Postdoctoral Research Associate at the Institute for Advanced Computing, Virginia Tech, Alexandria, Virginia, USA, working with Prof. [Lingjia Liu](https://www.lingjialiu.org/).
+- I was a Postdoctoral Research Associate at the Institute for Advanced Computing, Virginia Tech, Alexandria, Virginia, USA, working with Prof. [Lingjia Liu](https://lingjialiu.ece.vt.edu/).
 
 - I received my Ph.D. in [Electrical and Computer Engineering from the University of Massachusetts Amherst](https://www.umass.edu/engineering/electrical-and-computer-engineering) in February 2026, with my dissertation titled “[AI-Driven Network Slicing in Multi-Domain Multi-Technology Wireless Networks](https://scholarworks.umass.edu/entities/publication/dda2a74f-d9ee-45b7-8755-25b9bf7d8340)” .
 
