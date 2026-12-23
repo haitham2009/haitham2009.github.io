@@ -43,6 +43,7 @@ Teaching
   
 Service and leadership
 ======
+* Assistant Editor, [Signal Processing](https://www.sciencedirect.com/journal/signal-processing) (Elsevier/EURASIP), effective January 2027.
 * Session Chair, IEEE Vehicular Technology Conference (VTC) 2026 Fall, Boston, MA, USA, September 2026. Session: “ML: Learning for Satellite, Aerial, and Robust Nets.”
 * Organizing Committee Member, NSF Workshop: US Advancing Leadership in Global Networking Standards (US-ALIGNS) 2026.
 * Solo organizing BRICCS seminar series for around 45 researchers (PhD students and postdocs).
